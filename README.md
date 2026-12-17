@@ -1,1 +1,3 @@
-# ga6-chart-extractor-1797466367
+# TDS 2026 Sep GA6 Question 2: The chart without a CSV
+
+Automated extraction script for interactive chart revenue values.
